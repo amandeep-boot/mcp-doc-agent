@@ -1,8 +1,5 @@
-from typing import Any, Dict, Optional
-import httpx
-import asyncio
+from typing import Any, Dict
 import logging
-import os
 from pathlib import Path
 from mcp.server.fastmcp import FastMCP
 from deepwiki.tools import (

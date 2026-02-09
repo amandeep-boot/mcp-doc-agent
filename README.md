@@ -95,3 +95,22 @@ See the `LICENCE` file for license information.
 
 ## Contributing
 Contributions are welcome! Please open issues or submit pull requests for improvements or bug fixes.
+
+### Might change to this standard file structure.
+```
+  my-project/
+  ├── src/
+  │   └── my_project/
+  │       ├── __init__.py
+  │       ├── main.py
+  │       └── ... (other modules/packages)
+  ├── tests/
+  │   ├── test_module_1.py
+  │   └── ...
+  ├── README.md
+  ├── LICENSE
+  ├── requirements.txt
+  ├── setup.py  (or pyproject.toml)
+  ├── .gitignore
+  └── ... (other config files, e.g., Dockerfile, config/)
+```
